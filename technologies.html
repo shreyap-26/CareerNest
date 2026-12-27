@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Technology Domains | CareerNest</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg sticky-top" data-bs-theme="light">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                CareerNest<span>.</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="careers.html">Careers</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="technologies.html">Technologies</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="roadmaps.html">Roadmaps</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="resources.html">Resources</a>
+                    </li>
+                     <li class="nav-item">
+                         <a class="nav-link" href="dashboard.html">Dashboard</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-2">
+                        <a class="btn btn-primary" href="signup.html">Sign Up</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- PAGE HEADER -->
+
+    <section class="page-header text-center">
+
+        <div class="container">
+
+            <span class="section-label">LEARN • EXPLORE • GROW</span>
+
+            <h1>Explore Technology Domains</h1>
+
+            <p>
+                Discover popular technology fields, understand the skills
+                required and find learning resources to begin your journey.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- TECHNOLOGY EXPLORER -->
+
+    <section class="technology-section py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <h2 class="section-title">Discover Your Technology</h2>
+
+                <p class="section-subtitle">
+                    Select a domain to explore its skills, tools, courses and learning roadmap.
+                </p>
+
+            </div>
+
+
+            <!-- SEARCH -->
+
+            <div class="career-search-wrapper mx-auto mb-5">
+
+                <input
+                    type="text"
+                    id="technologySearch"
+                    class="form-control"
+                    placeholder="Search technology domains...">
+
+            </div>
+
+
+            <!-- TECHNOLOGY CARDS -->
+
+            <div class="row g-4" id="technologyContainer">
+
+
+                <!-- 1. Web Development -->
+
+                <div class="col-lg-4 col-md-6 technology-item" data-name="web development">
+
+                    <div class="technology-card h-100">
+
+                        <div class="technology-icon">🌐</div>
+
+                        <h3>Web Development</h3>
+
+                        <p>
+                            Learn to create responsive websites and interactive
+                            web applications using modern technologies.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-tech="web">
+                            Explore Domain
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 2. Programming -->
+
+                <div class="col-lg-4 col-md-6 technology-item" data-name="programming">
+
+                    <div class="technology-card h-100">
+
+                        <div class="technology-icon">💻</div>
+
+                        <h3>Programming</h3>
+
+                        <p>
+                            Develop logical thinking and learn programming
+                            languages to build software applications.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-tech="programming">
+                            Explore Domain
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 3. Data Analytics -->
+
+                <div class="col-lg-4 col-md-6 technology-item" data-name="data analytics">
+
+                    <div class="technology-card h-100">
+
+                        <div class="technology-icon">📊</div>
+
+                        <h3>Data Analytics</h3>
+
+                        <p>
+                            Explore data, identify patterns and transform
+                            information into meaningful insights.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-tech="analytics">
+                            Explore Domain
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 4. Artificial Intelligence -->
+
+                <div class="col-lg-4 col-md-6 technology-item" data-name="artificial intelligence machine learning">
+
+                    <div class="technology-card h-100">
+
+                        <div class="technology-icon">🤖</div>
+
+                        <h3>Artificial Intelligence</h3>
+
+                        <p>
+                            Understand intelligent systems, machine learning
+                            and the future of AI-powered applications.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-tech="ai">
+                            Explore Domain
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 5. Cloud Computing -->
+
+                <div class="col-lg-4 col-md-6 technology-item" data-name="cloud computing">
+
+                    <div class="technology-card h-100">
+
+                        <div class="technology-icon">☁️</div>
+
+                        <h3>Cloud Computing</h3>
+
+                        <p>
+                            Learn how applications and data are stored,
+                            managed and accessed through cloud platforms.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-tech="cloud">
+                            Explore Domain
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 6. Cybersecurity -->
+
+                <div class="col-lg-4 col-md-6 technology-item" data-name="cybersecurity">
+
+                    <div class="technology-card h-100">
+
+                        <div class="technology-icon">🔐</div>
+
+                        <h3>Cybersecurity</h3>
+
+                        <p>
+                            Explore digital security, network protection
+                            and techniques to defend against cyber threats.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-tech="cyber">
+                            Explore Domain
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 7. Database Management -->
+
+                <div class="col-lg-4 col-md-6 technology-item" data-name="database management">
+
+                    <div class="technology-card h-100">
+
+                        <div class="technology-icon">🗄️</div>
+
+                        <h3>Database Management</h3>
+
+                        <p>
+                            Learn how to store, organise, manage and retrieve
+                            information using database technologies.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-tech="database">
+                            Explore Domain
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 8. DevOps -->
+
+                <div class="col-lg-4 col-md-6 technology-item" data-name="devops">
+
+                    <div class="technology-card h-100">
+
+                        <div class="technology-icon">⚙️</div>
+
+                        <h3>DevOps</h3>
+
+                        <p>
+                            Understand automation, collaboration and tools
+                            used to improve software development and delivery.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-tech="devops">
+                            Explore Domain
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 9. Mobile App Development -->
+
+                <div class="col-lg-4 col-md-6 technology-item" data-name="mobile app development">
+
+                    <div class="technology-card h-100">
+
+                        <div class="technology-icon">📱</div>
+
+                        <h3>Mobile App Development</h3>
+
+                        <p>
+                            Discover how mobile applications are designed
+                            and developed for smartphones and tablets.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-tech="mobile">
+                            Explore Domain
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- NO RESULTS -->
+
+            <div id="noTechnologyResults" class="text-center mt-5" style="display: none;">
+
+                <h4>No technology domains found</h4>
+
+                <p>Try searching with another keyword.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TECHNOLOGY DETAILS MODAL -->
+
+    <div class="modal fade" id="technologyModal" tabindex="-1"
+        aria-labelledby="technologyModalLabel" aria-hidden="true">
+
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title" id="technologyModalLabel">
+                        <span id="techTitle">Technology Details</span>
+                    </h5>
+
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Close">
+                    </button>
+
+                </div>
+
+
+                <div class="modal-body">
+
+                    <!-- Overview -->
+
+                    <section class="mb-4">
+
+                        <h5>About This Domain</h5>
+
+                        <p id="techDescription"></p>
+
+                    </section>
+
+
+                    <!-- Skills -->
+
+                    <section class="mb-4">
+
+                        <h5>Skills to Learn</h5>
+
+                        <ul id="techSkills"></ul>
+
+                    </section>
+
+
+                    <!-- Tools -->
+
+                    <section class="mb-4">
+
+                        <h5>Popular Tools and Technologies</h5>
+
+                        <ul id="techTools"></ul>
+
+                    </section>
+
+
+                    <!-- Free Courses -->
+
+                    <section class="mb-4">
+
+                        <h5>🆓 Free Learning Courses</h5>
+
+                        <p>
+                            Start learning with these free resources.
+                        </p>
+
+                        <ul id="freeCourses"></ul>
+
+                    </section>
+
+
+                    <!-- Paid Courses -->
+
+                    <section class="mb-4">
+
+                        <h5>⭐ Paid Learning Courses</h5>
+
+                        <p>
+                            Explore structured courses and guided learning options.
+                        </p>
+
+                        <ul id="paidCourses"></ul>
+
+                    </section>
+
+
+                    <!-- Career Opportunities -->
+
+                    <section class="mb-4">
+
+                        <h5>Career Opportunities</h5>
+
+                        <ul id="techCareers"></ul>
+
+                    </section>
+
+
+                    <!-- Roadmap -->
+
+                    <section class="mb-3">
+
+                        <h5>Suggested Learning Roadmap</h5>
+
+                        <p id="techRoadmap"></p>
+
+                    </section>
+
+                </div>
+
+
+                <div class="modal-footer">
+
+                    <button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                        Close
+                    </button>
+
+                    <a href="resources.html" class="btn btn-primary">
+                        Explore More Resources
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer text-center">
+
+        <div class="container">
+
+            <h4>CareerNest</h4>
+
+            <p>Discover your career. Build your future.</p>
+
+            <p class="mb-0">
+                © 2026 CareerNest. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

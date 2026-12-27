@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Careers | CareerNest</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-lg sticky-top" data-bs-theme="light">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                CareerNest<span>.</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="careers.html">Careers</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="technologies.html">Technologies</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="roadmaps.html">Roadmaps</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="resources.html">Resources</a>
+                    </li>
+                     <li class="nav-item">
+                         <a class="nav-link" href="dashboard.html">Dashboard</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    
+                     <li class="nav-item ms-lg-2">
+                        <a class="btn btn-primary" href="signup.html">Sign Up</a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- ================= PAGE HEADER ================= -->
+
+    <section class="page-header text-center">
+        <div class="container">
+
+            <span class="section-label">YOUR FUTURE STARTS HERE</span>
+
+            <h1>Explore Career Opportunities</h1>
+
+            <p>
+                Discover exciting career paths in Computer Applications.
+                Explore different roles, understand the required skills
+                and find a career that matches your interests.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- ================= CAREER EXPLORER ================= -->
+
+    <section class="career-explorer py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <h2 class="section-title">Find Your Career Path</h2>
+
+                <p class="section-subtitle">
+                    Explore different technology careers and learn what each role involves.
+                </p>
+
+            </div>
+
+
+            <!-- Search Bar -->
+
+            <div class="career-search-wrapper mx-auto mb-5">
+
+                <input
+                    type="text"
+                    id="careerSearch"
+                    class="form-control"
+                    placeholder="Search careers...">
+
+            </div>
+
+
+            <!-- Career Cards -->
+
+            <div class="row g-4" id="careerContainer">
+
+
+                <!-- 1. Web Developer -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 career-item" data-name="web developer">
+
+                    <div class="career-card h-100">
+
+                        <div class="career-icon">🌐</div>
+
+                        <h3>Web Developer</h3>
+
+                        <p>
+                            Create and maintain websites and web applications
+                            using modern web technologies.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-career="web">
+                            Explore Career
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 2. Software Developer -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 career-item" data-name="software developer">
+
+                    <div class="career-card h-100">
+
+                        <div class="career-icon">💻</div>
+
+                        <h3>Software Developer</h3>
+
+                        <p>
+                            Design, develop and maintain software applications
+                            to solve real-world problems.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-career="software">
+                            Explore Career
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 3. Data Analyst -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 career-item" data-name="data analyst">
+
+                    <div class="career-card h-100">
+
+                        <div class="career-icon">📊</div>
+
+                        <h3>Data Analyst</h3>
+
+                        <p>
+                            Analyse data, identify patterns and create reports
+                            that support business decisions.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-career="data">
+                            Explore Career
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 4. Business Analyst -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 career-item" data-name="business analyst">
+
+                    <div class="career-card h-100">
+
+                        <div class="career-icon">📈</div>
+
+                        <h3>Business Analyst</h3>
+
+                        <p>
+                            Understand business needs and use data and
+                            technology to improve processes.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-career="business">
+                            Explore Career
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 5. Cybersecurity Analyst -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 career-item" data-name="cybersecurity analyst">
+
+                    <div class="career-card h-100">
+
+                        <div class="career-icon">🔐</div>
+
+                        <h3>Cybersecurity Analyst</h3>
+
+                        <p>
+                            Protect computer systems, networks and data
+                            from cyber threats and security attacks.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-career="cyber">
+                            Explore Career
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 6. Cloud Engineer -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 career-item" data-name="cloud engineer">
+
+                    <div class="career-card h-100">
+
+                        <div class="career-icon">☁️</div>
+
+                        <h3>Cloud Engineer</h3>
+
+                        <p>
+                            Build, manage and maintain cloud-based
+                            infrastructure and services.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-career="cloud">
+                            Explore Career
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 7. DevOps Engineer -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 career-item" data-name="devops engineer">
+
+                    <div class="career-card h-100">
+
+                        <div class="career-icon">⚙️</div>
+
+                        <h3>DevOps Engineer</h3>
+
+                        <p>
+                            Improve software development and deployment
+                            through automation and collaboration.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-career="devops">
+                            Explore Career
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 8. Database Administrator -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 career-item" data-name="database administrator">
+
+                    <div class="career-card h-100">
+
+                        <div class="career-icon">🗄️</div>
+
+                        <h3>Database Administrator</h3>
+
+                        <p>
+                            Manage databases, maintain data security
+                            and ensure reliable data access.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-career="database">
+                            Explore Career
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 9. Mobile App Developer -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 career-item" data-name="mobile app developer">
+
+                    <div class="career-card h-100">
+
+                        <div class="career-icon">📱</div>
+
+                        <h3>Mobile App Developer</h3>
+
+                        <p>
+                            Develop applications for smartphones and
+                            tablets using mobile development technologies.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-career="mobile">
+                            Explore Career
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 10. UI/UX Designer -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 career-item" data-name="ui ux designer">
+
+                    <div class="career-card h-100">
+
+                        <div class="career-icon">🎨</div>
+
+                        <h3>UI/UX Designer</h3>
+
+                        <p>
+                            Design attractive and user-friendly digital
+                            experiences for websites and applications.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-career="uiux">
+                            Explore Career
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 11. AI/ML Engineer -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 career-item" data-name="ai ml engineer">
+
+                    <div class="career-card h-100">
+
+                        <div class="career-icon">🤖</div>
+
+                        <h3>AI/ML Engineer</h3>
+
+                        <p>
+                            Build intelligent systems using artificial
+                            intelligence and machine learning techniques.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-career="ai">
+                            Explore Career
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 12. Software Tester -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 career-item" data-name="software tester">
+
+                    <div class="career-card h-100">
+
+                        <div class="career-icon">🧪</div>
+
+                        <h3>Software Tester</h3>
+
+                        <p>
+                            Test software applications, identify bugs
+                            and ensure quality before release.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-career="testing">
+                            Explore Career
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 13. Network Administrator -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 career-item" data-name="network administrator">
+
+                    <div class="career-card h-100">
+
+                        <div class="career-icon">🌍</div>
+
+                        <h3>Network Administrator</h3>
+
+                        <p>
+                            Manage computer networks and maintain
+                            reliable network connectivity and security.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-career="network">
+                            Explore Career
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 14. Systems Analyst -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 career-item" data-name="systems analyst">
+
+                    <div class="career-card h-100">
+
+                        <div class="career-icon">🖥️</div>
+
+                        <h3>Systems Analyst</h3>
+
+                        <p>
+                            Study business and technology requirements
+                            to improve information systems.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-career="systems">
+                            Explore Career
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 15. IT Support Specialist -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 career-item" data-name="it support specialist">
+
+                    <div class="career-card h-100">
+
+                        <div class="career-icon">🛠️</div>
+
+                        <h3>IT Support Specialist</h3>
+
+                        <p>
+                            Help users troubleshoot technical issues
+                            with computers, software and networks.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-career="support">
+                            Explore Career
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 16. IT Consultant -->
+
+                <div class="col-lg-3 col-md-4 col-sm-6 career-item" data-name="it consultant">
+
+                    <div class="career-card h-100">
+
+                        <div class="career-icon">👩‍💼</div>
+
+                        <h3>IT Consultant</h3>
+
+                        <p>
+                            Advise organisations on technology solutions
+                            that improve their business operations.
+                        </p>
+
+                        <button class="btn btn-outline-primary"
+                            data-career="consultant">
+                            Explore Career
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            </div>
+
+
+
+            <!-- No Search Results -->
+
+            <div id="noResults" class="text-center mt-5" style="display: none;">
+
+                <h4>No careers found</h4>
+
+                <p>
+                    Try searching with a different career name.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CAREER DETAILS MODAL ================= -->
+
+    <div class="modal fade" id="careerModal" tabindex="-1"
+        aria-labelledby="careerModalLabel" aria-hidden="true">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title" id="careerModalLabel">
+                        <span id="modalTitle">Career Details</span>
+                    </h5>
+
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Close">
+                    </button>
+
+                </div>
+
+
+                <div class="modal-body">
+
+                    <div class="mb-4">
+
+                        <h6>About This Career</h6>
+
+                        <p id="modalDescription"></p>
+
+                    </div>
+
+
+                    <div class="mb-4">
+
+                        <h6>Required Skills</h6>
+
+                        <ul id="modalSkills"></ul>
+
+                    </div>
+
+
+                    <div class="mb-4">
+
+                        <h6>Tools and Technologies</h6>
+
+                        <ul id="modalTools"></ul>
+
+                    </div>
+
+
+                    <div class="mb-4">
+
+                        <h6>Possible Job Roles</h6>
+
+                        <ul id="modalJobs"></ul>
+
+                    </div>
+
+
+                    <div class="mb-3">
+
+                        <h6>Suggested Learning Roadmap</h6>
+
+                        <p id="modalRoadmap"></p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="modal-footer">
+
+                    <button type="button" class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                        Close
+                    </button>
+
+                    <a href="roadmaps.html" class="btn btn-primary">
+                        Explore Roadmaps
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer text-center">
+
+        <div class="container">
+
+            <h4>CareerNest</h4>
+
+            <p>
+                Discover your career. Build your future.
+            </p>
+
+            <p class="mb-0">
+                © 2026 CareerNest. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

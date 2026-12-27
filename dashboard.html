@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | CareerNest</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <div class="dashboard-layout">
+
+        <!-- Sidebar -->
+        <aside class="dashboard-sidebar">
+
+            <a href="index.html" class="dashboard-brand">
+                <i class="bi bi-mortarboard-fill"></i>
+                CareerNest
+            </a>
+
+            <p class="sidebar-label">MAIN MENU</p>
+
+            <nav class="dashboard-nav">
+
+                <a href="dashboard.html" class="active">
+                    <i class="bi bi-grid-fill"></i>
+                    Overview
+                </a>
+
+                <a href="careers.html">
+                    <i class="bi bi-compass"></i>
+                    Explore Careers
+                </a>
+
+                <a href="technologies.html">
+                    <i class="bi bi-book"></i>
+                    Technologies
+                </a>
+
+                <a href="roadmaps.html">
+                    <i class="bi bi-signpost-split"></i>
+                    Career Roadmaps
+                </a>
+
+                <a href="resources.html">
+                    <i class="bi bi-folder2-open"></i>
+                    Resources
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <div class="sidebar-help">
+                    <i class="bi bi-stars"></i>
+                    <h6>Keep Growing!</h6>
+                    <p>Small steps today lead to big achievements tomorrow.</p>
+                </div>
+
+                <a href="#" id="logoutButton" class="logout-link">
+                    <i class="bi bi-box-arrow-left"></i>
+                    Logout
+                </a>
+
+            </div>
+
+        </aside>
+
+        <!-- Main Dashboard -->
+        <main class="dashboard-main">
+
+            <header class="dashboard-topbar">
+
+                <div>
+                    <span class="dashboard-date">YOUR LEARNING SPACE</span>
+                    <h4>Student Dashboard</h4>
+                </div>
+
+                <div class="dashboard-profile">
+
+                    <div class="profile-icon">
+                        <i class="bi bi-person-fill"></i>
+                    </div>
+
+                    <div>
+                        <strong id="dashboardName">Student</strong>
+                        <span id="dashboardEmail">CareerNest Learner</span>
+                    </div>
+
+                </div>
+
+            </header>
+
+            <!-- Welcome Banner -->
+            <section class="welcome-banner">
+
+                <div>
+                    <span class="welcome-label">WELCOME TO CAREERNEST</span>
+
+                    <h1>Let's Build Your Future! <span>✨</span></h1>
+
+                    <p>
+                        Explore exciting career paths, develop new skills,
+                        and take one step closer to your dream career.
+                    </p>
+
+                    <a href="careers.html" class="welcome-button">
+                        Explore Careers
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="welcome-art">
+                    <i class="bi bi-rocket-takeoff-fill"></i>
+                    <span class="welcome-star star-one">✦</span>
+                    <span class="welcome-star star-two">✧</span>
+                </div>
+
+            </section>
+
+            <!-- Quick Stats -->
+            <section class="dashboard-stats">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon purple">
+                        <i class="bi bi-compass"></i>
+                    </div>
+
+                    <div>
+                        <h3>16+</h3>
+                        <p>Career Options</p>
+                    </div>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <div class="stat-icon blue">
+                        <i class="bi bi-book-half"></i>
+                    </div>
+
+                    <div>
+                        <h3>20+</h3>
+                        <p>Learning Resources</p>
+                    </div>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <div class="stat-icon pink">
+                        <i class="bi bi-map"></i>
+                    </div>
+
+                    <div>
+                        <h3>16+</h3>
+                        <p>Career Roadmaps</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Explore Section -->
+            <section class="dashboard-section">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="dashboard-date">START EXPLORING</span>
+                        <h2>Your Learning Journey</h2>
+                    </div>
+
+                </div>
+
+                <div class="journey-grid">
+
+                    <a href="careers.html" class="journey-card journey-purple">
+
+                        <div class="journey-icon">
+                            <i class="bi bi-compass-fill"></i>
+                        </div>
+
+                        <h4>Explore Careers</h4>
+
+                        <p>
+                            Discover different technology careers
+                            and find what interests you.
+                        </p>
+
+                        <span>
+                            Explore Now
+                            <i class="bi bi-arrow-up-right"></i>
+                        </span>
+
+                    </a>
+
+                    <a href="technologies.html" class="journey-card journey-blue">
+
+                        <div class="journey-icon">
+                            <i class="bi bi-laptop-fill"></i>
+                        </div>
+
+                        <h4>Technologies</h4>
+
+                        <p>
+                            Explore technology domains and find
+                            free and paid courses to build your skills.
+                        </p>
+
+                        <span>
+                            Start Learning
+                            <i class="bi bi-arrow-up-right"></i>
+                        </span>
+
+                    </a>
+
+                    <a href="roadmaps.html" class="journey-card journey-pink">
+
+                        <div class="journey-icon">
+                            <i class="bi bi-signpost-2-fill"></i>
+                        </div>
+
+                        <h4>Career Roadmaps</h4>
+
+                        <p>
+                            Follow step-by-step learning paths
+                            for your dream role.
+                        </p>
+
+                        <span>
+                            View Roadmaps
+                            <i class="bi bi-arrow-up-right"></i>
+                        </span>
+
+                    </a>
+
+                    <a href="resources.html" class="journey-card journey-orange">
+
+                        <div class="journey-icon">
+                            <i class="bi bi-folder-fill"></i>
+                        </div>
+
+                        <h4>Resources</h4>
+
+                        <p>
+                            Explore useful websites, tutorials,
+                            and learning materials.
+                        </p>
+
+                        <span>
+                            View Resources
+                            <i class="bi bi-arrow-up-right"></i>
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </section>
+
+            <!-- Bottom Message -->
+            <section class="dashboard-motivation">
+
+                <i class="bi bi-lightbulb-fill"></i>
+
+                <div>
+                    <h5>Your future is created by what you learn today.</h5>
+                    <p>Stay curious, keep practicing, and believe in your progress!</p>
+                </div>
+
+            </section>
+
+            <!-- Footer -->
+            <footer class="dashboard-footer">
+                © 2026 CareerNest | Discover. Learn. Grow.
+            </footer>
+
+        </main>
+
+    </div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
